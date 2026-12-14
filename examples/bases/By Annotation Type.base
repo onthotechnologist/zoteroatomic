@@ -1,0 +1,25 @@
+filters:
+  and:
+    - 'note.type == "annotation"'
+    - 'note.zotero_library_id != null'
+views:
+  - type: table
+    name: By Annotation Type
+    groupBy:
+      property: note.annotation_type
+      direction: ASC
+    order:
+      - file.name
+      - note.color
+      - note.zotero_tags
+      - note.source_title
+  - type: table
+    name: By Color
+    groupBy:
+      property: note.color
+      direction: ASC
+    order:
+      - file.name
+      - note.annotation_type
+      - note.zotero_tags
+      - note.source_title

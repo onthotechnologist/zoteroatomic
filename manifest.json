@@ -1,0 +1,9 @@
+{
+  "id": "zotero-atomic",
+  "name": "Zotero Atomic",
+  "version": "0.3.0",
+  "minAppVersion": "1.8.9",
+  "description": "Import and sync standalone notes from local Zotero PDF annotations.",
+  "author": "Zotero Atomic contributors (fork of Timur’s Zotero Highlights Sync)",
+  "isDesktopOnly": true
+}

@@ -1,0 +1,16 @@
+filters:
+  and:
+    - 'note.type == "annotation"'
+    - 'note.zotero_library_id != null'
+    - 'note.status == "inbox"'
+views:
+  - type: table
+    name: Research Inbox
+    order:
+      - file.name
+      - note.source_title
+      - note.authors
+      - note.year
+      - note.page
+      - note.source_deleted
+      - note.imported_at

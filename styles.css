@@ -1,0 +1,69 @@
+.zotero-atomic-modal {
+  width: min(760px, 94vw);
+}
+.zotero-atomic-modal .modal-content {
+  display: grid;
+  gap: var(--size-4-2);
+}
+.zotero-atomic-list,
+.zotero-atomic-details,
+.zotero-atomic-template-preview {
+  max-height: 40vh;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.zotero-atomic-list {
+  border-block: 1px solid var(--background-modifier-border);
+}
+.zotero-atomic-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: var(--size-4-2);
+  padding: var(--size-4-2);
+  cursor: pointer;
+}
+.zotero-atomic-row + .zotero-atomic-row {
+  border-top: 1px solid var(--background-modifier-border);
+}
+.zotero-atomic-row:hover {
+  background: var(--background-modifier-hover);
+}
+.zotero-atomic-meta {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+.zotero-atomic-meta:empty {
+  display: none;
+}
+.zotero-atomic-excerpt {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin-top: var(--size-4-1);
+}
+.zotero-atomic-footer,
+.zotero-atomic-pdf {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--size-4-2);
+}
+.zotero-atomic-footer > span {
+  margin-inline-end: auto;
+}
+.zotero-atomic-pdfs {
+  max-height: 20vh;
+  overflow: auto;
+}
+.zotero-atomic-pdf {
+  margin: var(--size-4-1) var(--size-4-3);
+}
+.zotero-atomic-template-input {
+  width: min(360px, 46vw);
+  font-family: var(--font-monospace);
+}
+.zotero-atomic-template-preview {
+  user-select: text;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

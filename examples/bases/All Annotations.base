@@ -1,0 +1,17 @@
+filters:
+  and:
+    - 'note.type == "annotation"'
+    - 'note.zotero_library_id != null'
+views:
+  - type: table
+    name: All Annotations
+    order:
+      - file.name
+      - note.authors
+      - note.year
+      - note.source_title
+      - note.item_type
+      - note.page
+      - note.zotero_tags
+      - note.status
+      - note.source_deleted
